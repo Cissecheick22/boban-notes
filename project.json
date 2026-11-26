@@ -50,5 +50,90 @@
       "Rappels",
       "Import depuis d'autres outils de notes"
     ]
-  }
+  },
+  "checklist": {
+    "gh-auth": "2026-11-26",
+    "naming": "2026-11-26",
+    "first-commit": "2026-11-26",
+    "mode": "2026-11-26",
+    "idea": "2026-11-26",
+    "tools": "2026-11-26",
+    "new": "2026-11-26"
+  },
+  "board": {
+    "scopes": [
+      "Maquette",
+      "Retours"
+    ],
+    "categories": [
+      "Code",
+      "Cowork",
+      "VPS",
+      "Cheick"
+    ]
+  },
+  "first_tickets": [
+    {
+      "key": "ecran-1",
+      "title": "Écran : Créer et modifier une note",
+      "category": "Code",
+      "scope": "Maquette",
+      "priority": "P1",
+      "status": "Prêt",
+      "body": "L'utilisateur écrit une note (titre et contenu) dans un éditeur ; elle est enregistrée automatiquement et il peut la modifier à tout moment.\n\nDans index.html / data.js, données factices seulement (dépôt public)."
+    },
+    {
+      "key": "ecran-2",
+      "title": "Écran : Liste de mes notes",
+      "category": "Code",
+      "scope": "Maquette",
+      "priority": "P1",
+      "status": "Prêt",
+      "body": "L'utilisateur voit toutes ses notes, les plus récentes en haut, avec un aperçu du contenu, et ouvre celle qu'il veut.\n\nDans index.html / data.js, données factices seulement (dépôt public)."
+    },
+    {
+      "key": "ecran-3",
+      "title": "Écran : Rechercher une note",
+      "category": "Code",
+      "scope": "Maquette",
+      "priority": "P1",
+      "status": "Prêt",
+      "body": "L'utilisateur tape un mot et la liste ne garde que les notes dont le titre ou le contenu le contient.\n\nDans index.html / data.js, données factices seulement (dépôt public)."
+    },
+    {
+      "key": "ecran-4",
+      "title": "Écran : Supprimer une note (corbeille)",
+      "category": "Code",
+      "scope": "Maquette",
+      "priority": "P2",
+      "status": "Prêt",
+      "body": "L'utilisateur supprime une note ; elle part dans une corbeille où il peut la restaurer pendant 30 jours ou la supprimer définitivement.\n\nDans index.html / data.js, données factices seulement (dépôt public)."
+    },
+    {
+      "key": "ecran-5",
+      "title": "Écran : Classer avec des étiquettes",
+      "category": "Code",
+      "scope": "Maquette",
+      "priority": "P2",
+      "status": "Prêt",
+      "body": "L'utilisateur ajoute des étiquettes à une note et filtre la liste par étiquette.\n\nDans index.html / data.js, données factices seulement (dépôt public)."
+    },
+    {
+      "key": "ecran-6",
+      "title": "Écran : Épingler une note",
+      "category": "Code",
+      "scope": "Maquette",
+      "priority": "P2",
+      "status": "Prêt",
+      "body": "L'utilisateur épingle ses notes importantes pour qu'elles restent en haut de la liste.\n\nDans index.html / data.js, données factices seulement (dépôt public)."
+    },
+    {
+      "key": "validation-maquette",
+      "title": "Validation de la maquette (specs)",
+      "category": "Cheick",
+      "scope": "Retours",
+      "priority": "P1",
+      "body": "Parcourir la maquette publiée, noter les retours en commentaire. Une fois validée : passer en projet complet sur le même cadrage ; la maquette devient la maquette globale."
+    }
+  ]
 }
