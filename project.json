@@ -1,0 +1,13 @@
+{
+  "name": "boban-notes",
+  "title": "Boban Notes",
+  "idea": "Une application pour créer, modifier, supprimer et retrouver ses notes personnelles.",
+  "mode": "prototype",
+  "github": {
+    "owner": "Cissecheick22",
+    "repo": "Cissecheick22/boban-notes",
+    "visibility": "public",
+    "project_number": null
+  },
+  "created": "2026-11-26"
+}
