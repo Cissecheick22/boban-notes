@@ -7,7 +7,7 @@
     "owner": "Cissecheick22",
     "repo": "Cissecheick22/boban-notes",
     "visibility": "public",
-    "project_number": null
+    "project_number": 6
   },
   "created": "2026-11-26",
   "cadrage": {
@@ -80,7 +80,8 @@
       "scope": "Maquette",
       "priority": "P1",
       "status": "Prêt",
-      "body": "L'utilisateur écrit une note (titre et contenu) dans un éditeur ; elle est enregistrée automatiquement et il peut la modifier à tout moment.\n\nDans index.html / data.js, données factices seulement (dépôt public)."
+      "body": "L'utilisateur écrit une note (titre et contenu) dans un éditeur ; elle est enregistrée automatiquement et il peut la modifier à tout moment.\n\nDans index.html / data.js, données factices seulement (dépôt public).",
+      "issue": 1
     },
     {
       "key": "ecran-2",
@@ -89,7 +90,8 @@
       "scope": "Maquette",
       "priority": "P1",
       "status": "Prêt",
-      "body": "L'utilisateur voit toutes ses notes, les plus récentes en haut, avec un aperçu du contenu, et ouvre celle qu'il veut.\n\nDans index.html / data.js, données factices seulement (dépôt public)."
+      "body": "L'utilisateur voit toutes ses notes, les plus récentes en haut, avec un aperçu du contenu, et ouvre celle qu'il veut.\n\nDans index.html / data.js, données factices seulement (dépôt public).",
+      "issue": 2
     },
     {
       "key": "ecran-3",
@@ -98,7 +100,8 @@
       "scope": "Maquette",
       "priority": "P1",
       "status": "Prêt",
-      "body": "L'utilisateur tape un mot et la liste ne garde que les notes dont le titre ou le contenu le contient.\n\nDans index.html / data.js, données factices seulement (dépôt public)."
+      "body": "L'utilisateur tape un mot et la liste ne garde que les notes dont le titre ou le contenu le contient.\n\nDans index.html / data.js, données factices seulement (dépôt public).",
+      "issue": 3
     },
     {
       "key": "ecran-4",
@@ -107,7 +110,8 @@
       "scope": "Maquette",
       "priority": "P2",
       "status": "Prêt",
-      "body": "L'utilisateur supprime une note ; elle part dans une corbeille où il peut la restaurer pendant 30 jours ou la supprimer définitivement.\n\nDans index.html / data.js, données factices seulement (dépôt public)."
+      "body": "L'utilisateur supprime une note ; elle part dans une corbeille où il peut la restaurer pendant 30 jours ou la supprimer définitivement.\n\nDans index.html / data.js, données factices seulement (dépôt public).",
+      "issue": 4
     },
     {
       "key": "ecran-5",
@@ -116,7 +120,8 @@
       "scope": "Maquette",
       "priority": "P2",
       "status": "Prêt",
-      "body": "L'utilisateur ajoute des étiquettes à une note et filtre la liste par étiquette.\n\nDans index.html / data.js, données factices seulement (dépôt public)."
+      "body": "L'utilisateur ajoute des étiquettes à une note et filtre la liste par étiquette.\n\nDans index.html / data.js, données factices seulement (dépôt public).",
+      "issue": 5
     },
     {
       "key": "ecran-6",
@@ -125,7 +130,8 @@
       "scope": "Maquette",
       "priority": "P2",
       "status": "Prêt",
-      "body": "L'utilisateur épingle ses notes importantes pour qu'elles restent en haut de la liste.\n\nDans index.html / data.js, données factices seulement (dépôt public)."
+      "body": "L'utilisateur épingle ses notes importantes pour qu'elles restent en haut de la liste.\n\nDans index.html / data.js, données factices seulement (dépôt public).",
+      "issue": 6
     },
     {
       "key": "validation-maquette",
@@ -133,7 +139,8 @@
       "category": "Cheick",
       "scope": "Retours",
       "priority": "P1",
-      "body": "Parcourir la maquette publiée, noter les retours en commentaire. Une fois validée : passer en projet complet sur le même cadrage ; la maquette devient la maquette globale."
+      "body": "Parcourir la maquette publiée, noter les retours en commentaire. Une fois validée : passer en projet complet sur le même cadrage ; la maquette devient la maquette globale.",
+      "issue": 7
     }
   ]
 }
