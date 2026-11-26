@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "projet": {
+    "nom": "boban-notes",
+    "titre": "Boban Notes"
+  },
+  "idee": "Une application pour créer, modifier, supprimer et retrouver ses notes personnelles.",
+  "cible": "Des particuliers qui veulent garder leurs notes au même endroit.",
+  "probleme": "Les notes sont éparpillées un peu partout (papier, téléphone, mails) et difficiles à retrouver.",
+  "fonctions": [
+    {
+      "titre": "Créer et modifier une note",
+      "description": "L'utilisateur écrit une note (titre et contenu) dans un éditeur ; elle est enregistrée automatiquement et il peut la modifier à tout moment.",
+      "nouvelle_page": true
+    },
+    {
+      "titre": "Liste de mes notes",
+      "description": "L'utilisateur voit toutes ses notes, les plus récentes en haut, avec un aperçu du contenu, et ouvre celle qu'il veut.",
+      "nouvelle_page": true
+    },
+    {
+      "titre": "Rechercher une note",
+      "description": "L'utilisateur tape un mot et la liste ne garde que les notes dont le titre ou le contenu le contient."
+    },
+    {
+      "titre": "Supprimer une note (corbeille)",
+      "description": "L'utilisateur supprime une note ; elle part dans une corbeille où il peut la restaurer pendant 30 jours ou la supprimer définitivement.",
+      "nouvelle_page": true
+    },
+    {
+      "titre": "Classer avec des étiquettes",
+      "description": "L'utilisateur ajoute des étiquettes à une note et filtre la liste par étiquette."
+    },
+    {
+      "titre": "Épingler une note",
+      "description": "L'utilisateur épingle ses notes importantes pour qu'elles restent en haut de la liste."
+    }
+  ],
+  "hors_perimetre": [
+    "Partage et collaboration entre utilisateurs",
+    "Pièces jointes et images",
+    "Application mobile hors ligne",
+    "Rappels",
+    "Import depuis d'autres outils de notes"
+  ],
+  "options": {
+    "mode": "prototype",
+    "github_owner": "Cissecheick22"
+  }
+}
